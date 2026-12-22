@@ -31,7 +31,6 @@ Based in Brisbane, Australia · applying for a 485 Temporary Graduate visa (full
 | UQ (DECO7380/7381) | **Capstone, team of 6** — [Formosa Bauhaus](https://3dstore.tech): photo-to-3D storefront that tells shoppers which surfaces were photographed and which the AI invented; merchant console, role-gated auth, guard on a shared AI budget | Shipped and live |
 | UQ Ventures | **[JourneyMate](https://stevensu04.github.io/journeymate/)** — mobile-first trip planner with AI suggestions, now also packaged as a Claude Code skill | Live prototype |
 | Hackathon | **[Jailbreak the Bouncer](https://jailbreak-the-bouncer.onrender.com/)** — party game for one screen and a room full of phones; Claude plays the bouncer | Built and playable in a weekend |
-| Practera (SAIEP) | Market analysis and growth strategy for WiseWordMedia, a sports advertising company | **4 of 5** recommendations adopted |
 
 #### 🧰 Toolbox
 
