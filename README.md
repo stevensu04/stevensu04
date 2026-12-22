@@ -14,7 +14,7 @@ Based in Brisbane, Australia.
 
 - **[eco-router-mcp](https://github.com/stevensu04/eco-router-mcp)** — published on npm and the MCP Registry; an MCP server that helps AI agents pick the lowest-carbon cloud region for a workload
 - **Formosa Bauhaus** (UQ capstone, team of 6) — a photo-to-3D web storefront that shows shoppers which surfaces were photographed and which the AI invented
-- **[EventNow](https://event-now-eight.vercel.app)** — event platform where organisers describe an event in one sentence and an AI agent fills in the form
+- **[EventNow](https://eventnow-brisbane.vercel.app)** — event platform where organisers describe an event in one sentence and an AI agent fills in the form
 - Looking for **graduate roles** starting 2027 in software engineering, data, or digital transformation
 
 #### 🛠️ Things I've shipped
